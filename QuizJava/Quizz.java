@@ -1,5 +1,5 @@
 package RpgAulaEAD;
-
+//lembre-se, + ou - 1 mês estudando java, então terá tudo que é de errado
 
 import java.util.Scanner;
 
@@ -65,33 +65,6 @@ public class AulaEADQuiz {
         System.out.print("Digite aqui: ");
 
     }
-   /* public static void erradaPergunta1(){
-        linha();
-        System.out.println("Esta afirmação está totalmente errada...");
-        pausa(1000);
-        System.out.println("Java é uma linguagem totalmente distinta de JavaScript");
-        pausa(1000);
-        System.out.println("JavaScript só recebeu este nome por uma jogada de marketing");
-        pausa(2000);
-        System.out.println("Onde Java estava sendo uma das linguagens mais famosas no mercado.");
-        pausa(2000);
-        System.out.println("Além disso, JS é para utilizações na web, enquanto Java é muito mais robusta.");
-        pausa(2000);
-        System.out.println("A resposta correta é a 2° Alternativa.");
-        linha();
-    }
-
-    public static void certaPergunta1 (){
-        linha();
-        System.out.println("Parabéns, você acertou!");
-        pausa(2000);
-        System.out.println("Java é uma linguagem robusta voltada mais para sistemas corporativos");
-        pausa(2000);
-        System.out.println("Enquanto JavaScript é voltada para aplicações em páginas web.");
-        linha();
-
-    }
-    */
     public static void pergunta2(){
         linha();
         System.out.println("Quiz -2- Qual linguagem é usada para estruturar/inserir arquivos em uma página web?");
